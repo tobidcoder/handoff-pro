@@ -59,6 +59,10 @@ Created: <timestamp> · Branch: <branch> · Last commit: <hash msg>
 
 Same as Mode A, plus a **"Brief for the next agent"** section at the top: role, constraints (stack, style, don't-touch files), and a definition of done. Keep it self-contained — the reader has no access to this conversation.
 
+## No file system? (e.g. Claude.ai chat)
+
+Output the same template in a single code block titled `HANDOFF.md` and tell the user to paste it into the next chat with: "Resume from this handoff." Skip the git steps and say so in the Status section.
+
 ## Rules
 
 - Facts only. If unsure whether something was finished, mark it 🔄 and say what's uncertain.
